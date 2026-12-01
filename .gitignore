@@ -33,3 +33,6 @@ build/
 .vscode/
 /Gestión de voluntariado comunitario.pdf
 /docs/
+
+
+.env
